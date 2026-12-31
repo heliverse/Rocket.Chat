@@ -12,7 +12,7 @@
 		"node-fetch": "^2.7.0"
 	},
 	"devDependencies": {
-		"@changesets/types": "^6.0.0",
+		"@changesets/types": "^7.1.0",
 		"@types/node": "~22.16.5",
 		"eslint": "~9.39.3",
 		"typescript": "~5.9.3"
