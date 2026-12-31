@@ -27,7 +27,7 @@
 		"@storybook/addon-styling-webpack": "^1.0.1",
 		"@storybook/addon-webpack5-compiler-swc": "~3.0.0",
 		"@storybook/blocks": "^8.6.17",
-		"@storybook/preview-api": "^8.6.17",
+		"@storybook/preview-api": "^8.6.20",
 		"@storybook/react-webpack5": "^8.6.17",
 		"@storybook/theming": "^8.6.17",
 		"react-virtuoso": "^4.12.0",

@@ -10006,7 +10006,7 @@ __metadata:
     "@storybook/addon-styling-webpack": "npm:^1.0.1"
     "@storybook/addon-webpack5-compiler-swc": "npm:~3.0.0"
     "@storybook/blocks": "npm:^8.6.17"
-    "@storybook/preview-api": "npm:^8.6.17"
+    "@storybook/preview-api": "npm:^8.6.20"
     "@storybook/react": "npm:^8.6.17"
     "@storybook/react-webpack5": "npm:^8.6.17"
     "@storybook/theming": "npm:^8.6.17"
@@ -11465,12 +11465,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/preview-api@npm:8.6.17, @storybook/preview-api@npm:^8.6.17":
+"@storybook/preview-api@npm:8.6.17":
   version: 8.6.17
   resolution: "@storybook/preview-api@npm:8.6.17"
   peerDependencies:
     storybook: ^8.2.0 || ^8.3.0-0 || ^8.4.0-0 || ^8.5.0-0 || ^8.6.0-0
   checksum: 10/cc5141088215f87a77a3b92aeecf08b921e64a18b7723839d85681e0145ac8089332395ef7d925a2663b2a335147ac65fe6dc5b27257402a0d9aabf72566aeba
+  languageName: node
+  linkType: hard
+
+"@storybook/preview-api@npm:^8.6.20":
+  version: 8.6.20
+  resolution: "@storybook/preview-api@npm:8.6.20"
+  peerDependencies:
+    storybook: ^8.2.0 || ^8.3.0-0 || ^8.4.0-0 || ^8.5.0-0 || ^8.6.0-0
+  checksum: 10/f215f3b4253cec0085c01a219f49f2a5ddd1a69a810496166d3e1dd0505feb732145fe6391d0b911dcabd9fb17542ac6a5ee91e5475cd66f5446cd81f6f1af8a
   languageName: node
   linkType: hard
 
