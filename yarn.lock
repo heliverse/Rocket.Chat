@@ -9150,7 +9150,7 @@ __metadata:
     "@rocket.chat/omni-core": "workspace:^"
     "@rocket.chat/omni-core-ee": "workspace:^"
     "@rocket.chat/omnichannel-services": "workspace:^"
-    "@rocket.chat/onboarding-ui": "npm:^0.36.2"
+    "@rocket.chat/onboarding-ui": "npm:^2.0.0"
     "@rocket.chat/password-policies": "workspace:^"
     "@rocket.chat/patch-injection": "workspace:^"
     "@rocket.chat/pdf-worker": "workspace:^"
@@ -9683,23 +9683,23 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/onboarding-ui@npm:^0.36.2, @rocket.chat/onboarding-ui@npm:~0.36.2":
-  version: 0.36.2
-  resolution: "@rocket.chat/onboarding-ui@npm:0.36.2"
+"@rocket.chat/onboarding-ui@npm:^2.0.0, @rocket.chat/onboarding-ui@npm:~2.0.0":
+  version: 2.0.0
+  resolution: "@rocket.chat/onboarding-ui@npm:2.0.0"
   dependencies:
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.4.2"
     react-hook-form: "npm:~7.54.2"
   peerDependencies:
-    "@rocket.chat/fuselage": "*"
-    "@rocket.chat/fuselage-hooks": "*"
-    "@rocket.chat/icons": "*"
-    "@rocket.chat/layout": "*"
-    "@rocket.chat/logo": "*"
-    "@rocket.chat/styled": "*"
+    "@rocket.chat/fuselage": 2.0.0
+    "@rocket.chat/fuselage-hooks": 0.44.1
+    "@rocket.chat/icons": 0.53.0
+    "@rocket.chat/layout": 2.0.0
+    "@rocket.chat/logo": 0.33.4
+    "@rocket.chat/styled": 0.35.0
     react: "*"
     react-dom: "*"
     react-i18next: "*"
-  checksum: 10/2201758c345332158bb1dc0b3627cc15f220c600731348b78bc187f8cc93c232b4efdbaed63603ea554170613ba04e734d3bc616546ad618913a07721e913d0d
+  checksum: 10/a64714cb5fbf9a6a6b5147f0edc38b89a5e4b43df11c6fbd4f6745b9522f40fb7e9dba191ffe5611813f0f600302d415698b27911ec6b739377b2a5b053e51e2
   languageName: node
   linkType: hard
 
@@ -10130,7 +10130,7 @@ __metadata:
     "@rocket.chat/logo": "npm:^0.32.4"
     "@rocket.chat/mock-providers": "workspace:^"
     "@rocket.chat/models": "workspace:~"
-    "@rocket.chat/onboarding-ui": "npm:~0.36.2"
+    "@rocket.chat/onboarding-ui": "npm:~2.0.0"
     "@rocket.chat/storybook-config": "workspace:~"
     "@rocket.chat/styled": "npm:~0.32.0"
     "@rocket.chat/tsconfig": "workspace:*"
@@ -23284,6 +23284,18 @@ __metadata:
   dependencies:
     "@babel/runtime": "npm:^7.22.5"
   checksum: 10/2f9de44e9771c1df97b10ecec25e429b530e6bfbb388e4adfa01c360217db04d29c7c19868fd7be9973abfecfb7ea2d146b2682f00dd41db5fb75a139db2ac38
+  languageName: node
+  linkType: hard
+
+"i18next@npm:~26.4.2":
+  version: 26.4.7
+  resolution: "i18next@npm:26.4.7"
+  peerDependencies:
+    typescript: ^5 || ^6 || ^7
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/245a9e70250841e57c9acc5a804a9f0ebddfdf6b1d509a2021ecf778c3b7535571590d39ce886d81c0f288557f9e47251d54506451da50812d33fc09154dc89c
   languageName: node
   linkType: hard
 
